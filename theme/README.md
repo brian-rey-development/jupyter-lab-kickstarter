@@ -1,4 +1,4 @@
-# WEB Laboratory
+# Kickstarter themes
 
 A midnight and ceramic theme pair for JupyterLab 4, with the Lucide icon set swapped in while the theme is active.
 

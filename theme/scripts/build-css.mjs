@@ -33,5 +33,5 @@ for (const { file, base, tokens } of THEMES) {
   const css = [fonts, read('style', 'vendor', base), read('style', 'tokens', tokens), read('style', 'mapping.css'), components].join('\n');
   writeFileSync(join(OUT, file), css);
 }
-writeFileSync(join(OUT, 'index.css'), '/* WEB Laboratory themes live in midnight.css and ceramic.css */\n');
+writeFileSync(join(OUT, 'index.css'), '/* Kickstarter themes live in midnight.css and ceramic.css */\n');
 console.log('themes written to', OUT);

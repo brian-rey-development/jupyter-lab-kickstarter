@@ -1,7 +1,7 @@
 [project]
 name = "my-project"
 version = "0.1.0"
-description = "Notebook project boilerplate with the WEB Laboratory theme."
+description = "Notebook project boilerplate with the Kickstarter themes."
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [

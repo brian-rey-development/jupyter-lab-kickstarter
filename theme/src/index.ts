@@ -12,8 +12,8 @@ interface ThemeSpec {
 }
 
 const THEMES: readonly ThemeSpec[] = [
-  { name: 'WEB Laboratory Midnight', file: 'midnight.css', isLight: false },
-  { name: 'WEB Laboratory Ceramic', file: 'ceramic.css', isLight: true }
+  { name: 'Kickstarter Midnight', file: 'midnight.css', isLight: false },
+  { name: 'Kickstarter Ceramic', file: 'ceramic.css', isLight: true }
 ];
 
 const originalSvgs = new Map<string, string>();
@@ -39,7 +39,7 @@ function restoreIcons(): void {
 
 const plugin: JupyterFrontEndPlugin<void> = {
   id: `${PACKAGE}:plugin`,
-  description: 'Registers the WEB Laboratory themes and swaps in the Lucide icon set while they are active.',
+  description: 'Registers the Kickstarter themes and swaps in the Lucide icon set while they are active.',
   requires: [IThemeManager],
   autoStart: true,
   activate: (_app: JupyterFrontEnd, manager: IThemeManager): void => {

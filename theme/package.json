@@ -1,7 +1,7 @@
 {
   "name": "jupyterlab-web-laboratory",
   "version": "0.1.0",
-  "description": "WEB Laboratory, a midnight and ceramic theme pair for JupyterLab.",
+  "description": "Midnight and ceramic themes for JupyterLab, part of the Jupyter Lab Kickstarter.",
   "license": "MIT",
   "keywords": [
     "jupyter",

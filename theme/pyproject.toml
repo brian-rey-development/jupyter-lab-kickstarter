@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "web-laboratory"
 version = "0.1.0"
-description = "WEB Laboratory, a midnight and ceramic theme pair for JupyterLab with a Lucide icon set."
+description = "Midnight and ceramic themes for JupyterLab with a Lucide icon set, part of the Jupyter Lab Kickstarter."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }

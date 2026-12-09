@@ -1,7 +1,7 @@
 {
   "name": "jupyterlab-web-laboratory",
   "version": "0.1.0",
-  "description": "WEB Laboratory, a midnight and ceramic theme pair for JupyterLab.",
+  "description": "Midnight and ceramic themes for JupyterLab, part of the Jupyter Lab Kickstarter.",
   "license": "MIT",
   "keywords": [
     "jupyter",
@@ -40,7 +40,7 @@
     "themePath": "style/themes/index.css",
     "outputDir": "web_laboratory/labextension",
     "_build": {
-      "load": "static/remoteEntry.831b0e383879d7138c81.js",
+      "load": "static/remoteEntry.3daeb4a74d942918ae2a.js",
       "extension": "./extension"
     }
   }
