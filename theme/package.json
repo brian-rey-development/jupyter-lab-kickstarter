@@ -1,0 +1,43 @@
+{
+  "name": "jupyterlab-web-laboratory",
+  "version": "0.1.0",
+  "description": "WEB Laboratory, a midnight and ceramic theme pair for JupyterLab.",
+  "license": "MIT",
+  "keywords": [
+    "jupyter",
+    "jupyterlab",
+    "jupyterlab-extension",
+    "jupyterlab-theme"
+  ],
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "files": [
+    "lib/**/*.{js,d.ts}",
+    "style/themes/**/*"
+  ],
+  "scripts": {
+    "build:css": "node scripts/build-css.mjs",
+    "build:ts": "tsc",
+    "build:ext": "jupyter labextension build . && node scripts/copy-themes.mjs",
+    "build:icons": "node scripts/build-icons.mjs",
+    "build": "pnpm build:css && pnpm build:icons && pnpm build:ts && pnpm build:ext",
+    "clean": "rm -rf lib web_laboratory/labextension tsconfig.tsbuildinfo"
+  },
+  "dependencies": {
+    "@jupyterlab/application": "^4.0.0",
+    "@jupyterlab/apputils": "^4.0.0",
+    "@jupyterlab/ui-components": "^4.6.7"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@jupyterlab/builder": "^4.0.0",
+    "lucide-static": "^1.89.0",
+    "typescript": "~5.5.0"
+  },
+  "jupyterlab": {
+    "extension": true,
+    "themePath": "style/themes/index.css",
+    "outputDir": "web_laboratory/labextension"
+  }
+}

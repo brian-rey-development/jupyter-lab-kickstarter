@@ -1,0 +1,27 @@
+{
+  "name": "rd-markdown-marks",
+  "version": "0.2.0",
+  "description": "Renders ==yellow==, ++green++ and --red-- in JupyterLab markdown cells, adds callouts, snippets and Ctrl+B and Ctrl+I.",
+  "license": "MIT",
+  "main": "lib/index.js",
+  "files": ["lib/**/*.js"],
+  "scripts": {
+    "build": "jupyter labextension build .",
+    "test": "node --test test/toggle.test.mjs"
+  },
+  "jupyterlab": {
+    "extension": true,
+    "outputDir": "rd_markdown_marks/labextension"
+  },
+  "devDependencies": {
+    "@jupyterlab/builder": "^4.5.11"
+  },
+  "dependencies": {
+    "@codemirror/autocomplete": "^6.20.4",
+    "@codemirror/state": "^6.0.0",
+    "@codemirror/view": "^6.0.0",
+    "@jupyterlab/application": "^4.0.0",
+    "@jupyterlab/codemirror": "^4.0.0",
+    "@jupyterlab/notebook": "^4.0.0"
+  }
+}

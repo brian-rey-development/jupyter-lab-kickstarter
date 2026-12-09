@@ -1,0 +1,59 @@
+[project]
+name = "my-project"
+version = "0.1.0"
+description = "Notebook project boilerplate with the WEB Laboratory theme."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10",
+    "numpy>=2.2",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "ipywidgets>=8.1.9",
+    "jupyterlab>=4.6.7",
+    "jupyterlab-vscode-icons-extension>=1.2.48",
+    "jupytext>=1.19.8",
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "rd-markdown-marks",
+    "ruff>=0.17.6",
+    "web-laboratory",
+]
+
+[tool.uv.sources]
+rd-markdown-marks = { path = "extensions/markdown-marks" }
+web-laboratory = { path = "theme" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-ra", "--strict-markers", "--strict-config"]
+
+[tool.mypy]
+strict = true
+files = ["src", "tests", "notebooks"]
+warn_unreachable = true
+enable_error_code = ["ignore-without-code", "redundant-expr", "truthy-bool"]
+
+[[tool.mypy.overrides]]
+module = ["matplotlib.*", "numpy.*"]
+ignore_missing_imports = true
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+extend-exclude = ["theme", "extensions"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "C4", "RUF", "PL", "ANN", "PT", "N", "TID"]
+ignore = ["PLR2004"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["PLR2004", "PLR0913", "PLR0917", "ANN401"]
+"notebooks/**" = ["E402"]

@@ -1,0 +1,35 @@
+:root {
+  --web-bg: #fafbfd;
+  --web-panel: #eff2f7;
+  --web-sunken: #e6ebf2;
+  --web-cell: #eff3f9;
+  --web-chrome: #e9eef5;
+  --web-chrome-fg: #3e4f68;
+  --web-chrome-active: #15253c;
+  --web-chrome-hover: rgba(21, 37, 60, 0.07);
+  --web-border: #dde3ec;
+  --web-border-strong: #c3ccd9;
+  --web-text: #15253c;
+  --web-text-muted: #627188;
+  --web-text-faint: #8793a6;
+  --web-accent: #c9233d;
+  --web-accent-strong: #a81b32;
+  --web-accent-soft: rgba(201, 35, 61, 0.08);
+  --web-blue: #245eb0;
+  --web-success: #0b7a4b;
+  --web-warn: #9a5b00;
+  --web-error: #c9233d;
+  --web-syn-keyword: #c9233d;
+  --web-syn-function: #245eb0;
+  --web-syn-number: #9a5b00;
+  --web-syn-string: #0b7a4b;
+  --web-syn-comment: #627188;
+  --web-syn-class: #7a4b00;
+  --web-syn-variable: #15253c;
+  --web-syn-operator: #15253c;
+  --rd-mark: oklch(0.92 0.15 95);
+  --rd-green: oklch(0.86 0.16 150);
+  --rd-red: oklch(0.55 0.22 27);
+  --rd-callout-l: 0.5;
+  --web-shadow: 0 1px 2px rgba(21, 37, 60, 0.08);
+}

@@ -1,0 +1,5 @@
+{
+  "packageManager": "python",
+  "packageName": "web_laboratory",
+  "uninstallInstructions": "Use your Python package manager (pip, uv) to uninstall the package `web-laboratory`"
+}

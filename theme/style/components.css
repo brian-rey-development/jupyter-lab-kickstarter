@@ -1,0 +1,241 @@
+/* Centered reading column */
+:root { --web-column: 960px; }
+
+.jp-NotebookPanel .jp-WindowedPanel-viewport {
+  left: 0;
+  right: 0;
+  width: auto;
+  max-width: var(--web-column);
+  margin-inline: auto;
+}
+
+.jp-MarkdownViewer .jp-RenderedHTMLCommon,
+.jp-RenderedMarkdown.jp-MarkdownViewer {
+  max-width: var(--web-column);
+  margin-inline: auto;
+}
+
+/* Cells, flat: a tint and one accent bar on the active cell, no boxes */
+.jp-CodeCell .jp-InputArea-editor {
+  background: var(--web-cell);
+  border: 0;
+  border-radius: 0;
+}
+
+.jp-Notebook .jp-Cell .jp-Collapser,
+.jp-Notebook .jp-Cell.jp-mod-active .jp-Collapser,
+.jp-Notebook .jp-Cell.jp-mod-selected .jp-Collapser,
+.jp-Notebook .jp-Cell .jp-OutputCollapser {
+  background: transparent;
+}
+
+.jp-Notebook .jp-Cell .jp-InputArea-editor,
+.jp-Notebook.jp-mod-editMode .jp-Cell.jp-mod-active .jp-InputArea-editor,
+.jp-Notebook.jp-mod-commandMode .jp-Cell.jp-mod-active .jp-InputArea-editor {
+  border: 0;
+  border-radius: 0;
+  outline: 0;
+}
+
+.jp-Notebook .jp-Cell.jp-mod-selected,
+.jp-Notebook.jp-mod-commandMode .jp-Cell.jp-mod-active.jp-mod-selected,
+.jp-Notebook.jp-mod-commandMode .jp-Cell.jp-mod-active,
+.jp-Notebook.jp-mod-editMode .jp-Cell.jp-mod-active {
+  border-color: transparent;
+  background: transparent;
+}
+
+.jp-Notebook.jp-mod-commandMode .jp-Cell.jp-mod-active.jp-mod-selected,
+.jp-Notebook.jp-mod-commandMode .jp-Cell.jp-mod-active,
+.jp-Notebook.jp-mod-editMode .jp-Cell.jp-mod-active {
+  box-shadow: inset 3px 0 0 var(--web-accent);
+}
+
+.jp-OutputArea-output img,
+.jp-OutputArea-output .jp-RenderedImage {
+  border-radius: 6px;
+}
+
+/* Rendered markdown hierarchy */
+.jp-RenderedHTMLCommon h1 { font-size: 2em; font-weight: 700; letter-spacing: -0.02em; border-bottom: 0; }
+.jp-RenderedHTMLCommon h2 { font-size: 1.5em; font-weight: 650; letter-spacing: -0.01em; padding-bottom: 0.25em; border-bottom: 1px solid var(--web-border); }
+.jp-RenderedHTMLCommon h3 { font-size: 1.2em; font-weight: 600; }
+.jp-RenderedHTMLCommon a { text-decoration-color: var(--web-border-strong); }
+.jp-RenderedHTMLCommon code { background: var(--web-cell); border: 1px solid var(--web-border); border-radius: 4px; padding: 0.05em 0.35em; }
+
+/* Main area tabs */
+#jp-main-dock-panel .lm-DockPanel-tabBar {
+  background: var(--web-sunken);
+}
+
+.jp-DirListing {
+  background: transparent;
+}
+
+.lm-DockPanel-tabBar .lm-TabBar-tab.lm-mod-current {
+  background: var(--web-bg);
+  border-top: 2px solid var(--web-accent);
+}
+
+.lm-DockPanel-tabBar .lm-TabBar-tab:not(.lm-mod-current) {
+  background: var(--web-sunken);
+}
+
+/* Left and right rails */
+.jp-SideBar.lm-TabBar {
+  background: var(--web-chrome);
+  --jp-inverse-layout-color3: var(--web-chrome-fg);
+  --jp-layout-color1: var(--web-chrome);
+  --jp-layout-color2: var(--web-chrome-hover);
+  border-right: 1px solid var(--web-border);
+}
+
+.jp-SideBar.jp-mod-right.lm-TabBar {
+  border-right: 0;
+  border-left: 1px solid var(--web-border);
+}
+
+.jp-SideBar .lm-TabBar-content {
+  background: transparent;
+}
+
+.jp-SideBar .lm-TabBar-tab {
+  border: 0;
+  border-left: 2px solid transparent;
+  background: transparent;
+}
+
+.jp-SideBar.jp-mod-right .lm-TabBar-tab {
+  border-left: 0;
+  border-right: 2px solid transparent;
+}
+
+.jp-SideBar .lm-TabBar-tab:hover {
+  background: var(--web-chrome-hover);
+  opacity: 1;
+}
+
+.jp-SideBar .lm-TabBar-tab.lm-mod-current {
+  opacity: 1;
+  background: var(--web-chrome-hover);
+  border-left-color: var(--web-accent);
+}
+
+.jp-SideBar.jp-mod-right .lm-TabBar-tab.lm-mod-current {
+  border-left-color: transparent;
+  border-right-color: var(--web-accent);
+}
+
+.jp-SideBar .lm-TabBar-tab [class*='jp-icon'][fill]:not([fill='none']) {
+  fill: var(--web-chrome-fg);
+}
+
+.jp-SideBar .lm-TabBar-tab.lm-mod-current [class*='jp-icon'][fill]:not([fill='none']) {
+  fill: var(--web-chrome-active);
+}
+
+/* Active cell bar, thin instead of the default 8px block */
+:root { --jp-cell-collapser-width: 3px; }
+
+.jp-Notebook .jp-Cell .jp-Collapser {
+  border-radius: 2px;
+  margin-right: 10px;
+}
+
+/* Status bar */
+#jp-main-statusbar {
+  background: var(--web-chrome);
+  color: var(--web-chrome-fg);
+  border-top: 1px solid var(--web-border);
+}
+
+#jp-main-statusbar .jp-StatusBar-TextItem,
+#jp-main-statusbar .jp-mod-highlighted {
+  color: var(--web-chrome-fg);
+}
+
+/* Brand mark replaces the Jupyter logo */
+#jp-top-panel {
+  min-height: 60px;
+  max-height: 60px;
+  background: var(--web-chrome);
+  border-bottom: 1px solid var(--web-border);
+}
+
+#jp-top-panel #jp-MainLogo,
+#jp-top-panel #jp-menu-panel,
+#jp-top-panel #jp-menu-panel .lm-MenuBar,
+#jp-top-panel #jp-title-panel-title,
+#jp-top-panel #jp-top-bar {
+  background: transparent;
+}
+
+#jp-MainLogo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 68px;
+  max-width: 68px;
+  background: transparent;
+}
+
+#jp-MainLogo svg,
+#jp-MainLogo img {
+  display: none;
+}
+
+#jp-MainLogo::before {
+  content: '';
+  width: 36px;
+  height: 52px;
+  background: var(--web-accent);
+  -webkit-mask: __LOGO_URI__ center / contain no-repeat;
+  mask: __LOGO_URI__ center / contain no-repeat;
+}
+
+#jp-menu-panel .lm-MenuBar,
+#jp-menu-panel .lm-MenuBar-content {
+  height: 100%;
+}
+
+#jp-menu-panel .lm-MenuBar-item {
+  display: flex;
+  align-items: center;
+}
+
+/* Focus and selection stay in the single accent */
+::selection { background: var(--web-accent-soft); }
+
+/* Lucide icon set, drawn as strokes so one rule themes every icon */
+:root { --web-icon: var(--web-text-muted); }
+
+.web-icon {
+  fill: none;
+  stroke: var(--web-icon);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.jp-SideBar { --web-icon: var(--web-chrome-fg); }
+.jp-SideBar .lm-TabBar-tab.lm-mod-current { --web-icon: var(--web-chrome-active); }
+.jp-ToolbarButtonComponent:hover,
+.jp-DirListing-item:hover { --web-icon: var(--web-text); }
+.jp-Notebook-toolbarCellTypeDropdown,
+.jp-Toolbar { --web-icon: var(--web-text-muted); }
+
+.jp-mod-accept,
+.jp-mod-styled.jp-mod-accept,
+.jp-FileBrowser .jp-Toolbar .jp-ToolbarButtonComponent.jp-mod-accept {
+  --web-icon: #ffffff;
+}
+
+.jp-FileBrowser .jp-Toolbar > .jp-Toolbar-item:first-child .jp-ToolbarButtonComponent {
+  background: var(--web-accent);
+  border-radius: 4px;
+  --web-icon: #ffffff;
+}
+
+.jp-FileBrowser .jp-Toolbar > .jp-Toolbar-item:first-child .jp-ToolbarButtonComponent:hover {
+  background: var(--web-accent-strong);
+}

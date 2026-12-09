@@ -1,0 +1,5 @@
+{
+  "packageManager": "python",
+  "packageName": "rd_markdown_marks",
+  "uninstallInstructions": "Use your Python package manager (pip, uv) to uninstall the package `rd-markdown-marks`"
+}

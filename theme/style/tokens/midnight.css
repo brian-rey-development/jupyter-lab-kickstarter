@@ -1,0 +1,35 @@
+:root {
+  --web-bg: #111c30;
+  --web-panel: #15233b;
+  --web-sunken: #0d1628;
+  --web-cell: #172640;
+  --web-chrome: #0e1a30;
+  --web-chrome-fg: #aebbd0;
+  --web-chrome-active: #ffffff;
+  --web-chrome-hover: rgba(255, 255, 255, 0.08);
+  --web-border: #263856;
+  --web-border-strong: #364b6e;
+  --web-text: #e6edf7;
+  --web-text-muted: #94a3b8;
+  --web-text-faint: #64748b;
+  --web-accent: #e5384f;
+  --web-accent-strong: #f4566b;
+  --web-accent-soft: rgba(229, 56, 79, 0.14);
+  --web-blue: #6cb2f0;
+  --web-success: #5fd0a0;
+  --web-warn: #e5b567;
+  --web-error: #f0626f;
+  --web-syn-keyword: #ef6f7e;
+  --web-syn-function: #6cb2f0;
+  --web-syn-number: #e5b567;
+  --web-syn-string: #7fd1a0;
+  --web-syn-comment: #6b7a90;
+  --web-syn-class: #e5c07b;
+  --web-syn-variable: #e6edf7;
+  --web-syn-operator: #c3cddc;
+  --rd-mark: oklch(0.92 0.15 95);
+  --rd-green: oklch(0.84 0.16 150);
+  --rd-red: oklch(0.58 0.22 27);
+  --rd-callout-l: 0.76;
+  --web-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.5"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rd-markdown-marks"
+version = "0.2.0"
+description = "JupyterLab markdown marks, callouts, snippets and Ctrl+B and Ctrl+I."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.hatch.build.targets.wheel]
+packages = ["rd_markdown_marks"]
+
+[tool.hatch.build.targets.wheel.shared-data]
+"rd_markdown_marks/labextension" = "share/jupyter/labextensions/rd-markdown-marks"
+"install.json" = "share/jupyter/labextensions/rd-markdown-marks/install.json"
+
+[tool.hatch.build.targets.sdist]
+include = ["rd_markdown_marks", "install.json", "README.md"]
