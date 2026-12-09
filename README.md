@@ -123,7 +123,3 @@ To pick the dark mode by default, change the theme name in `.jupyter/settings/@j
 ```sh
 uv add --dev jupyterlab-some-extension
 ```
-
-## About the emblem
-
-The spider emblem in the top bar and in this README belongs to Marvel and appears here as a personal tribute. Before making a copy of this repository public, replace `docs/logo.svg` and `theme/assets/logo.svg`, then run `make theme`.
